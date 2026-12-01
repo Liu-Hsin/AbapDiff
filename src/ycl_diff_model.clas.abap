@@ -59,7 +59,7 @@ CLASS YCL_DIFF_MODEL IMPLEMENTATION.
         others     = 1.
 
     loop at lt_inc into data(ls_inc).
-      append ls_inc-include to rt.
+      append ls_inc-master to rt.
     endloop.
 
     sort rt.
